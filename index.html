@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="az" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="“Ümid Yeri” Uşaq Sığınacağı və Reabilitasiya Mərkəzi — 1997-ci ildən hər uşağın təhlükəsiz gələcəyinə açılan qapı.">
+    <title>Ümid Yeri | Uşaq Sığınacağı və Reabilitasiya Mərkəzi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo" href="#ana-sehife">
+                <span class="logo-mark" aria-hidden="true">
+                    <svg class="logo-svg" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="56" height="56" rx="15" fill="#fbf4f1" />
+                        <path d="M9 26.5L28 11L47 26.5" stroke="#b95f70" stroke-width="4" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M15 24V43C15 44.6569 16.3431 46 18 46H38C39.6569 46 41 44.6569 41 43V24"
+                            stroke="#b95f70" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path
+                            d="M28 40C28 40 20 34.4 20 28.6C20 25.8 22.1 23.8 24.7 23.8C26.3 23.8 27.5 24.7 28 25.8C28.5 24.7 29.7 23.8 31.3 23.8C33.9 23.8 36 25.8 36 28.6C36 34.4 28 40 28 40Z"
+                            fill="#b95f70" />
+                        <circle cx="28" cy="19.5" r="2.6" fill="#e5b65d" />
+                    </svg>
+                </span>
+                <span class="logo-copy">
+                    <strong>Ümid Yeri</strong>
+                    <small data-az="Uşaq Sığınacağı • 1997-ci ildən"
+                        data-en="Children's Shelter • Since 1997">Uşaq Sığınacağı • 1997-ci ildən</small>
+                </span>
+            </a>
+
+            <button type="button" class="hamburger" id="hamburger" aria-label="Menyunu aç" aria-expanded="false">☰</button>
+
+            <nav id="nav" aria-label="Əsas naviqasiya">
+                <a class="active" href="#ana-sehife" data-az="Ana səhifə" data-en="Home">Ana səhifə</a>
+                <a href="#haqqimizda" data-az="Haqqımızda" data-en="About">Haqqımızda</a>
+                <a href="#netice" data-az="Nəticələrimiz" data-en="Our impact">Nəticələrimiz</a>
+                <a href="#fealiyyet" data-az="Fəaliyyətimiz" data-en="Our work">Fəaliyyətimiz</a>
+                <a href="#layiheler" data-az="Layihələrimiz" data-en="Projects">Layihələrimiz</a>
+                <a href="#media" data-az="Son xəbərlər" data-en="News">Son xəbərlər</a>
+                <a href="#magaza" data-az="Mağaza" data-en="Shop">Mağaza</a>
+                <a href="#elaqe" data-az="Əlaqə" data-en="Contact">Əlaqə</a>
+            </nav>
+
+            <div class="header-tools">
+                <div class="languages">
+                    <button type="button" class="lang active" data-lang="az">AZ</button>
+                    <span>|</span>
+                    <button type="button" class="lang" data-lang="en">EN</button>
+                </div>
+                <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Qara rejimə keç">
+                    <span class="theme-icon" aria-hidden="true">☾</span>
+                    <span class="theme-label">Qara rejim</span>
+                </button>
+                <button type="button" class="search-btn" id="searchToggle" aria-label="Axtarış" aria-expanded="false">⌕</button>
+                <button type="button" class="btn primary header-donate-btn" data-open-donate
+                    data-az="İanə et ♡" data-en="Donate ♡">İanə et ♡</button>
+            </div>
+        </div>
+
+        <div class="search-panel" id="searchPanel" role="search">
+            <div class="search-row">
+                <input id="searchInput" type="search" placeholder="Saytda, xəbərlərdə və mağazada axtar..."
+                    data-placeholder-az="Saytda, xəbərlərdə və mağazada axtar..."
+                    data-placeholder-en="Search shelter, news & shop...">
+                <button type="button" id="searchGo" data-az="Axtar" data-en="Search">Axtar</button>
+            </div>
+            <p id="searchStatus" class="search-status" aria-live="polite"></p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Geniş Hero Karusel Bölməsi -->
+        <section class="hero-section container" id="ana-sehife">
+            <div class="hero-carousel" id="heroCarousel" tabindex="0" aria-roledescription="carousel"
+                aria-label="Ümid Yeri əsas slaydlar">
+                <div class="carousel-viewport">
+                    <div class="carousel-track" id="carouselTrack">
+                        <!-- Slayd 1 -->
+                        <article class="carousel-slide">
+                            <img src="images/hero-1.jpg" data-fallback-kind="shelter"
+                                alt="Ümid Yeri sığınacağında uşaqların səmimi mütaliə və qayğı mühiti">
+                            <div class="slide-scrim" aria-hidden="true"></div>
+                            <div class="slide-content">
+                                <span class="slide-eyebrow" data-az="“ÜMİD YERİ” UŞAQ SIĞINACAĞI • 1997-Cİ İLDƏN"
+                                    data-en="“ÜMİD YERİ” CHILDREN'S SHELTER • SINCE 1997">“ÜMİD YERİ” UŞAQ SIĞINACAĞI • 1997-Cİ İLDƏN</span>
+                                <h1 data-az="Küçələrin damı yoxdur, amma “Ümid Yeri” var!"
+                                    data-en="The streets have no roof, but there is “Ümid Yeri”!">Küçələrin damı yoxdur, amma “Ümid Yeri” var!</h1>
+                                <p data-az="Binə qəsəbəsindəki 53 yerlik müasir sığınacağımızda valideyn himayəsindən məhrum uşaqlara isti ev, təhsil, psixoloji reabilitasiya və sevgi dolu gələcək bəxş edirik."
+                                    data-en="At our 53-bed modern shelter in Bina settlement, Baku, we offer children without parental care a warm home, education, psychological recovery, and a hopeful future.">
+                                    Binə qəsəbəsindəki 53 yerlik müasir sığınacağımızda valideyn himayəsindən məhrum uşaqlara isti ev, təhsil, psixoloji reabilitasiya və sevgi dolu gələcək bəxş edirik.</p>
+                                <div class="slide-actions">
+                                    <button type="button" class="btn primary hero-donate-cta" data-open-donate
+                                        data-az="İndi ianə et ♡" data-en="Donate now ♡">İndi ianə et ♡</button>
+                                    <a class="btn slide-ghost-btn" href="#haqqimizda"
+                                        data-az="Haqqımızda oxu →" data-en="About us →">Haqqımızda oxu →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Slayd 2 -->
+                        <article class="carousel-slide">
+                            <img loading="lazy" src="images/hero-2.jpg" data-fallback-kind="education"
+                                alt="Ümid Yeri sinif otaqlarında dərs və informatika hazırlığı">
+                            <div class="slide-scrim" aria-hidden="true"></div>
+                            <div class="slide-content">
+                                <span class="slide-eyebrow" data-az="TƏHSİL, İNFORMATİKA VƏ FƏRDİ İNKİŞAF"
+                                    data-en="EDUCATION, IT & INDIVIDUAL GROWTH">TƏHSİL, İNFORMATİKA VƏ FƏRDİ İNKİŞAF</span>
+                                <h2 data-az="Hər uşaq üçün bilik, qayğı və güvənli sabah"
+                                    data-en="Knowledge, care, and a confident tomorrow for every child">Hər uşaq üçün bilik, qayğı və güvənli sabah</h2>
+                                <p data-az="Sinif otaqlarımızda və informatika kabinetimizdə uşaqların məktəbə hazırlığı, dil bilikləri və peşə yönümü gündəlik dəstəklənir."
+                                    data-en="In our study classrooms and computer lab, residents build school readiness, language skills, and digital literacy every day.">
+                                    Sinif otaqlarımızda və informatika kabinetimizdə uşaqların məktəbə hazırlığı, dil bilikləri və peşə yönümü gündəlik dəstəklənir.</p>
+                                <div class="slide-actions">
+                                    <a class="btn primary" href="#fealiyyet"
+                                        data-az="Fəaliyyətimizə bax →" data-en="Explore our work →">Fəaliyyətimizə bax →</a>
+                                    <a class="btn slide-ghost-btn" href="#pul-kocurme"
+                                        data-az="Birbaşa dəstək göndər" data-en="Send direct support">Birbaşa dəstək göndər</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Slayd 3 -->
+                        <article class="carousel-slide">
+                            <img loading="lazy" src="images/hero-3.jpg" data-fallback-kind="painting"
+                                alt="Uşaqların rəsm, keramika və toxuculuq əl işləri emalatxanası">
+                            <div class="slide-scrim" aria-hidden="true"></div>
+                            <div class="slide-content">
+                                <span class="slide-eyebrow" data-az="YARADICILIQ EMALATXANASI VƏ XEYRİYYƏ MAĞAZASI"
+                                    data-en="CREATIVE STUDIO & CHARITY SHOP">YARADICILIQ EMALATXANASI VƏ XEYRİYYƏ MAĞAZASI</span>
+                                <h2 data-az="Uşaqların əl işləri ilə xəyallarına dayaq olun"
+                                    data-en="Support children's dreams through their handmade crafts">Uşaqların əl işləri ilə xəyallarına dayaq olun</h2>
+                                <p data-az="Rəsm əsərləri, keramika fincanlar, toxunma oyuncaqlar və suvenirlərdən əldə edilən bütün gəlir birbaşa uşaqların təhsilinə yönəlir."
+                                    data-en="All proceeds from paintings, ceramic mugs, knitted toys, and keepsakes go directly to children's education and creative studios.">
+                                    Rəsm əsərləri, keramika fincanlar, toxunma oyuncaqlar və suvenirlərdən əldə edilən bütün gəlir birbaşa uşaqların təhsilinə yönəlir.</p>
+                                <div class="slide-actions">
+                                    <a class="btn primary" href="#magaza"
+                                        data-az="Əl işləri mağazasına keç →" data-en="Visit handmade shop →">Əl işləri mağazasına keç →</a>
+                                    <button type="button" class="btn slide-ghost-btn" data-open-donate
+                                        data-az="Birbaşa yardım et ♡" data-en="Donate directly ♡">Birbaşa yardım et ♡</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Slayd 4 -->
+                        <article class="carousel-slide">
+                            <img loading="lazy" src="images/hero-4.jpg" data-fallback-kind="care"
+                                alt="Ümid Yeri həyətində könüllülər və uşaqların xoşbəxt anları">
+                            <div class="slide-scrim" aria-hidden="true"></div>
+                            <div class="slide-content">
+                                <span class="slide-eyebrow" data-az="KÖNÜLLÜLÜK VƏ DOSTLUQ PROQRAMI"
+                                    data-en="VOLUNTEERING & FRIENDSHIP PROGRAM">KÖNÜLLÜLÜK VƏ DOSTLUQ PROQRAMI</span>
+                                <h2 data-az="Ümid Yeri Dostu olun, bir uşağın həyatını dəyişin"
+                                    data-en="Become a Friend of Ümid Yeri and transform a child's life">Ümid Yeri Dostu olun, bir uşağın həyatını dəyişin</h2>
+                                <p data-az="Mentorluq, yaradıcılıq tədbirləri və ya aylıq dəstək ilə 3000-dən çox uşağa uzanan mərhəmət hekayəsinin bir hissəsi olun."
+                                    data-en="Join our community of care through mentoring, creative workshops, or monthly friendship contributions.">
+                                    Mentorluq, yaradıcılıq tədbirləri və ya aylıq dəstək ilə 3000-dən çox uşağa uzanan mərhəmət hekayəsinin bir hissəsi olun.</p>
+                                <div class="slide-actions">
+                                    <button type="button" class="btn primary" data-open-friend
+                                        data-az="Ümid Yeri Dostu ol →" data-en="Become a friend →">Ümid Yeri Dostu ol →</button>
+                                    <a class="btn slide-ghost-btn" href="#elaqe"
+                                        data-az="Bizimlə əlaqə" data-en="Contact us">Bizimlə əlaqə</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <button type="button" class="carousel-btn prev" id="carouselPrev" aria-label="Əvvəlki slayd">‹</button>
+                <button type="button" class="carousel-btn next" id="carouselNext" aria-label="Növbəti slayd">›</button>
+
+                <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Slayd göstəriciləri">
+                    <button type="button" class="carousel-dot active" data-slide="0" aria-label="Slayd 1" aria-selected="true"></button>
+                    <button type="button" class="carousel-dot" data-slide="1" aria-label="Slayd 2" aria-selected="false"></button>
+                    <button type="button" class="carousel-dot" data-slide="2" aria-label="Slayd 3" aria-selected="false"></button>
+                    <button type="button" class="carousel-dot" data-slide="3" aria-label="Slayd 4" aria-selected="false"></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-actions container">
+            <button type="button" class="action-card donation" data-open-donate>
+                <span class="action-icon">♥</span>
+                <span class="action-copy">
+                    <small data-az="1997-ci ildən dəstək olunan uşaqlar" data-en="Children supported since 1997">1997-ci ildən dəstək olunan uşaqlar</small>
+                    <strong>3 000+</strong>
+                    <em class="action-pill" data-az="Pul köçür / İanə et →" data-en="Transfer / Donate now →">Pul köçür / İanə et →</em>
+                </span>
+            </button>
+            <a class="action-card shop" href="#magaza">
+                <span class="action-icon">🛍</span>
+                <span class="action-copy">
+                    <strong data-az="Uşaqların əl işləri mağazası" data-en="Children's handmade shop">Uşaqların əl işləri mağazası</strong>
+                    <small data-az="Xeyriyyə rəsm və suvenirləri" data-en="Charity paintings & souvenirs">Xeyriyyə rəsm və suvenirləri</small>
+                </span>
+            </a>
+            <button type="button" class="action-card friends" data-open-friend>
+                <span class="action-icon">♟</span>
+                <span class="action-copy">
+                    <strong data-az="Ümid Yeri Dostu ol" data-en="Become a friend">Ümid Yeri Dostu ol</strong>
+                    <small data-az="Könüllü və davamlı dəstək proqramı" data-en="Volunteer & ongoing support">Könüllü və davamlı dəstək proqramı</small>
+                </span>
+            </button>
+        </section>
+
+        <!-- Haqqımızda Bölməsi (Düzəldilmiş Anchor və Scroll Hədəfi) -->
+        <section class="about-band" id="haqqimizda">
+            <div class="container about-grid">
+                <div class="about-copy">
+                    <span class="eyebrow" data-az="HAQQIMIZDA • 1997-Cİ İLDƏN" data-en="ABOUT US • SINCE 1997">HAQQIMIZDA • 1997-Cİ İLDƏN</span>
+                    <h2 data-az="Hər uşağın öz hekayəsi, hər hekayənin bir “Ümid Yeri” var."
+                        data-en="Every child has a story, and every story deserves a place of hope.">Hər uşağın öz hekayəsi, hər hekayənin bir “Ümid Yeri” var.</h2>
+                    <p data-az="1997-ci ildə Nigar Mənsimlinin təşəbbüsü və rəhbərliyi ilə qurulan “Ümid Yeri” Uşaq Sığınacağı Xeyriyyə Cəmiyyəti ölkəmizin ilk uşaq sığınacaqlarından biridir. Bakı şəhəri, Xəzər rayonu, Binə qəsəbəsində yerləşən 53 yerlik müasir ikimərtəbəli binamızda 18 yaşınadək valideyn himayəsindən məhrum və çətin həyat şəraitində qalan uşaqlara təhlükəsiz ev, hüquqi müdafiə, təhsil, tibbi-psixoloji reabilitasiya və cəmiyyətə reinteqrasiya dəstəyi göstərilir."
+                        data-en="Founded in 1997 and led by Nigar Mansimli, the Ümid Yeri Children's Shelter Charity is one of Azerbaijan's pioneering child protection shelters. Inside our 53-bed two-story home in Bina settlement, Baku, children under 18 receive safe housing, legal protection, schooling, medical-psychological care, and social reintegration support.">
+                        1997-ci ildə Nigar Mənsimlinin təşəbbüsü və rəhbərliyi ilə qurulan “Ümid Yeri” Uşaq Sığınacağı Xeyriyyə Cəmiyyəti ölkəmizin ilk uşaq sığınacaqlarından biridir. Bakı şəhəri, Xəzər rayonu, Binə qəsəbəsində yerləşən 53 yerlik müasir ikimərtəbəli binamızda 18 yaşınadək valideyn himayəsindən məhrum və çətin həyat şəraitində qalan uşaqlara təhlükəsiz ev, hüquqi müdafiə, təhsil, tibbi-psixoloji reabilitasiya və cəmiyyətə reinteqrasiya dəstəyi göstərilir.</p>
+                    <div class="about-highlights">
+                        <div class="about-pill" data-az="✓ 2019-cu ildə yenidən qurulmuş 53 yerlik bina"
+                            data-en="✓ 53-bed facility rebuilt in 2019">✓ 2019-cu ildə yenidən qurulmuş 53 yerlik bina</div>
+                        <div class="about-pill" data-az="✓ Sinif otaqları, informatika və yaradıcılıq studiyaları"
+                            data-en="✓ Classrooms, computer lab & art workshops">✓ Sinif otaqları, informatika və yaradıcılıq studiyaları</div>
+                        <div class="about-pill" data-az="✓ Psixoloq, sosial işçi və hüquqi yardım komandası"
+                            data-en="✓ Dedicated psychologists, social workers & legal aid">✓ Psixoloq, sosial işçi və hüquqi yardım komandası</div>
+                    </div>
+                    <div class="about-actions">
+                        <button type="button" class="btn primary" data-open-donate
+                            data-az="Sığınacağa dəstək ol ♡" data-en="Support the shelter ♡">Sığınacağa dəstək ol ♡</button>
+                        <a class="btn light-btn" href="#fealiyyet"
+                            data-az="Proqramlarımızla tanış ol →" data-en="See our programs →">Proqramlarımızla tanış ol →</a>
+                    </div>
+                </div>
+
+                <div class="about-visual">
+                    <div class="about-photo-frame">
+                        <img loading="lazy" src="images/hero-4.jpg" data-fallback-kind="shelter"
+                            alt="Ümid Yeri sığınacağının həyətində uşaqlar və könüllülər">
+                    </div>
+                    <div class="about-quote-card">
+                        <strong data-az="“Burada uşaqlar yalnız sığınacaq deyil, ailə sevgisi və gələcəyə inam tapırlar.”"
+                            data-en="“Here, children find not only shelter, but family warmth and faith in tomorrow.”">“Burada uşaqlar yalnız sığınacaq deyil, ailə sevgisi və gələcəyə inam tapırlar.”</strong>
+                        <span data-az="Nigar Mənsimli • Təsisçi və rəhbər" data-en="Nigar Mansimli • Founder & Director">Nigar Mənsimli • Təsisçi və rəhbər</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nəticələrimiz -->
+        <section class="stats container" id="netice">
+            <div class="stat"><span class="stat-icon">♟</span><strong>3000+</strong><small
+                    data-az="Qayğı göstərilən uşaq" data-en="Children cared for">Qayğı göstərilən uşaq</small></div>
+            <div class="stat"><span class="stat-icon">⌂</span><strong>1997-dən</strong><small data-az="Fəaliyyət təcrübəsi"
+                    data-en="Operating since 1997">Fəaliyyət təcrübəsi</small></div>
+            <div class="stat"><span class="stat-icon">♡</span><strong>53 yerlik</strong><small data-az="Müasir sığınacaq binası"
+                    data-en="Modern shelter capacity">Müasir sığınacaq binası</small></div>
+            <div class="stat"><span class="stat-icon">★</span><strong>24/7</strong><small data-az="Fasiləsiz qayğı və müdafiə"
+                    data-en="Round-the-clock care">Fasiləsiz qayğı və müdafiə</small></div>
+        </section>
+
+        <!-- Birbaşa Dəstək və Pul Köçürməsi Bloku -->
+        <section class="direct-transfer-section container" id="pul-kocurme">
+            <div class="direct-transfer-card">
+                <div class="transfer-info">
+                    <span class="eyebrow" data-az="BİRBAŞA DƏSTƏK VƏ PUL KÖÇÜRMƏSİ"
+                        data-en="DIRECT SUPPORT & MONEY TRANSFER">BİRBAŞA DƏSTƏK VƏ PUL KÖÇÜRMƏSİ</span>
+                    <h2 data-az="Sığınacağımızdakı uşaqlara bir toxunuşla dəstək göndərin"
+                        data-en="Send direct support to our shelter children in one click">Sığınacağımızdakı uşaqlara bir toxunuşla dəstək göndərin</h2>
+                    <p data-az="Köçürdüyünüz hər məbləğ Binə qəsəbəsindəki sığınacağımızda yaşayan 18 yaşınadək uşaqların gündəlik qidası, məktəb ləvazimatları, tibbi-psixoloji yardımı və yaradıcılıq dərnəklərinə yönəldilir."
+                        data-en="Every contribution directly funds daily meals, school supplies, medical and psychological care, and creative workshops for children under 18 at our Bina shelter.">
+                        Köçürdüyünüz hər məbləğ Binə qəsəbəsindəki sığınacağımızda yaşayan 18 yaşınadək uşaqların gündəlik qidası, məktəb ləvazimatları, tibbi-psixoloji yardımı və yaradıcılıq dərnəklərinə yönəldilir.</p>
+                    <div class="transfer-trust-pills">
+                        <span data-az="✓ 1997-ci ildən rəsmi fəaliyyət" data-en="✓ Registered charity since 1997">✓ 1997-ci ildən rəsmi fəaliyyət</span>
+                        <span data-az="✓ 100% uşaqların ehtiyaclarına" data-en="✓ 100% for children's needs">✓ 100% uşaqların ehtiyaclarına</span>
+                    </div>
+                </div>
+
+                <div class="transfer-controls">
+                    <div class="inline-amounts" role="group" aria-label="Hazır ianə məbləğləri">
+                        <button type="button" class="inline-amt-btn" data-value="10">10 ₼</button>
+                        <button type="button" class="inline-amt-btn chosen" data-value="25">25 ₼</button>
+                        <button type="button" class="inline-amt-btn" data-value="50">50 ₼</button>
+                        <button type="button" class="inline-amt-btn" data-value="100">100 ₼</button>
+                    </div>
+
+                    <div class="transfer-input-row">
+                        <label class="inline-amount-field">
+                            <span data-az="İstənilən məbləğ (AZN)" data-en="Custom amount (AZN)">İstənilən məbləğ (AZN)</span>
+                            <input id="inlineOtherAmount" type="number" min="1" placeholder="Məs: 35 AZN"
+                                data-placeholder-az="Məs: 35 AZN" data-placeholder-en="e.g. 35 AZN">
+                        </label>
+                    </div>
+
+                    <div class="pay-kind inline-pay-kind">
+                        <label><input type="radio" name="inlineKind" value="once" checked> <span data-az="Birdəfəlik" data-en="One-time">Birdəfəlik</span></label>
+                        <label><input type="radio" name="inlineKind" value="monthly"> <span data-az="Aylıq" data-en="Monthly">Aylıq</span></label>
+                    </div>
+
+                    <div class="transfer-submit-row">
+                        <button type="button" class="btn primary full" id="inlineDonateBtn"
+                            data-az="Köçürməni təsdiqlə →" data-en="Confirm transfer →">Köçürməni təsdiqlə →</button>
+                    </div>
+                    <p class="status" id="inlineDonateStatus" aria-live="polite"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fəaliyyətimiz Bölməsi -->
+        <section class="work-section" id="fealiyyet">
+            <div class="container">
+                <div class="section-header-wide">
+                    <div>
+                        <span class="eyebrow" data-az="BİZİM İŞİMİZ" data-en="OUR WORK">BİZİM İŞİMİZ</span>
+                        <h2 data-az="“Ümid Yeri” Uşaq Sığınacağının əsas fəaliyyət istiqamətləri"
+                            data-en="Core programs of the “Ümid Yeri” Children's Shelter">“Ümid Yeri” Uşaq Sığınacağının əsas fəaliyyət istiqamətləri</h2>
+                        <p data-az="Mərkəzimizdə hər uşağa təhlükəsiz yaşayış mühiti, hüquqi müdafiə, təhsil və cəmiyyətə reinteqrasiya dəstəyi göstərilir."
+                            data-en="At our center, every child receives safe housing, legal protection, education, and holistic reintegration support.">
+                            Mərkəzimizdə hər uşağa təhlükəsiz yaşayış mühiti, hüquqi müdafiə, təhsil və cəmiyyətə reinteqrasiya dəstəyi göstərilir.</p>
+                    </div>
+                    <a class="btn light-btn" href="#haqqimizda" data-az="Haqqımızda →" data-en="About us →">Haqqımızda →</a>
+                </div>
+
+                <div class="activity-cards-grid">
+                    <article class="work-card">
+                        <div class="work-card-media">
+                            <img loading="lazy" src="images/hero-1.jpg" data-fallback-kind="shelter"
+                                alt="Ümid Yeri uşaq sığınacağında təhlükəsiz yaşayış və qayğı">
+                            <span class="work-badge" data-az="Sığınacaq və Qulluq" data-en="Shelter & Care">Sığınacaq və Qulluq</span>
+                        </div>
+                        <div class="work-card-body">
+                            <h3 data-az="Təhlükəsiz sığınacaq və 24/7 qayğı" data-en="Safe shelter & 24/7 care">Təhlükəsiz sığınacaq və 24/7 qayğı</h3>
+                            <p data-az="Binə qəsəbəsindəki 53 yerlik müasir ikimərtəbəli binamızda 18 yaşınadək uşaqlar rahat yataqxanalar, sağlam qidalanma və ailə mühiti ilə təmin olunurlar."
+                                data-en="In our modern 53-bed two-story facility in Bina, children under 18 receive comfortable living spaces, nutritious meals, and warm daily care.">
+                                Binə qəsəbəsindəki 53 yerlik müasir ikimərtəbəli binamızda 18 yaşınadək uşaqlar rahat yataqxanalar, sağlam qidalanma və ailə mühiti ilə təmin olunurlar.</p>
+                            <button type="button" class="btn soft-btn work-card-btn" data-article="fealiyyet-siginacaq"
+                                data-az="Ətraflı oxu →" data-en="Read more →">Ətraflı oxu →</button>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="work-card-media">
+                            <img loading="lazy" src="images/hero-4.jpg" data-fallback-kind="care"
+                                alt="Uşaqlara psixoloji və sosial reabilitasiya dəstəyi">
+                            <span class="work-badge" data-az="Reabilitasiya" data-en="Rehabilitation">Reabilitasiya</span>
+                        </div>
+                        <div class="work-card-body">
+                            <h3 data-az="Psixoloji, tibbi və hüquqi reabilitasiya" data-en="Psychological, medical & legal care">Psixoloji, tibbi və hüquqi reabilitasiya</h3>
+                            <p data-az="Peşəkar psixoloqlar, sosial işçilər və hüquqşünaslar uşaqların travmalarını sağaltmağa, şəxsiyyət sənədlərini bərpa etməyə və hüquqlarını qorumağa kömək edirlər."
+                                data-en="Dedicated psychologists, social workers, and legal advisors support trauma recovery, civil documentation, and child rights protection.">
+                                Peşəkar psixoloqlar, sosial işçilər və hüquqşünaslar uşaqların travmalarını sağaltmağa, şəxsiyyət sənədlərini bərpa etməyə və hüquqlarını qorumağa kömək edirlər.</p>
+                            <button type="button" class="btn soft-btn work-card-btn" data-article="fealiyyet-reabilitasiya"
+                                data-az="Ətraflı oxu →" data-en="Read more →">Ətraflı oxu →</button>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="work-card-media">
+                            <img loading="lazy" src="images/hero-2.jpg" data-fallback-kind="education"
+                                alt="Uşaqların təhsil və informatika dərsləri">
+                            <span class="work-badge" data-az="Təhsil və İnteqrasiya" data-en="Education & Inclusion">Təhsil və İnteqrasiya</span>
+                        </div>
+                        <div class="work-card-body">
+                            <h3 data-az="Təhsilə cəlbetmə və informatika hazırlığı" data-en="Schooling & digital literacy">Təhsilə cəlbetmə və informatika hazırlığı</h3>
+                            <p data-az="Sinif otaqlarımızda və informatika kabinetimizdə uşaqların məktəb proqramına uyğunlaşması, əlavə dərslər və cəmiyyətə reinteqrasiyası təmin edilir."
+                                data-en="Inside our classrooms and computer lab, children receive catch-up schooling, tutoring, and guidance for smooth social reintegration.">
+                                Sinif otaqlarımızda və informatika kabinetimizdə uşaqların məktəb proqramına uyğunlaşması, əlavə dərslər və cəmiyyətə reinteqrasiyası təmin edilir.</p>
+                            <button type="button" class="btn soft-btn work-card-btn" data-article="fealiyyet-tehsil"
+                                data-az="Ətraflı oxu →" data-en="Read more →">Ətraflı oxu →</button>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="work-card-media">
+                            <img loading="lazy" src="images/hero-3.jpg" data-fallback-kind="painting"
+                                alt="Xalçaçılıq, rəssamlıq və yaradıcılıq emalatxanası">
+                            <span class="work-badge" data-az="Yaradıcılıq və İdman" data-en="Crafts & Sports">Yaradıcılıq və İdman</span>
+                        </div>
+                        <div class="work-card-body">
+                            <h3 data-az="Xalçaçılıq, rəssamlıq və gimnastika bölmələri" data-en="Carpet weaving, art & gymnastics">Xalçaçılıq, rəssamlıq və gimnastika bölmələri</h3>
+                            <p data-az="Xüsusi emalatxanalarımızda uşaqlar rəssamlıq, xalçaçılıq, əl işləri sənətlərini öyrənir, həmçinin idman və gimnastika məşğələlərində iştirak edirlər."
+                                data-en="In dedicated studios, residents learn painting, carpet weaving, and handcrafts while staying active in sports and gymnastics clubs.">
+                                Xüsusi emalatxanalarımızda uşaqlar rəssamlıq, xalçaçılıq, əl işləri sənətlərini öyrənir, həmçinin idman və gimnastika məşğələlərində iştirak edirlər.</p>
+                            <button type="button" class="btn soft-btn work-card-btn" data-article="fealiyyet-yaradiciliq"
+                                data-az="Ətraflı oxu →" data-en="Read more →">Ətraflı oxu →</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layihələrimiz, Sərbəst Rubrikalar və Uşağın İnkişaf Yolu -->
+        <section class="editorial-split container" id="layiheler">
+            <div class="rubrics-block">
+                <div class="section-title">
+                    <h2 data-az="Layihələrimiz və Sərbəst rubrikalar" data-en="Projects & Our columns">Layihələrimiz və Sərbəst rubrikalar</h2>
+                    <a href="#media" data-az="Son xəbərlər →" data-en="Latest news →">Son xəbərlər →</a>
+                </div>
+                <p class="block-lead" data-az="Mərkəzimizin layihələri, mütəxəssislərimizin tövsiyələri və uşaqların səmimi hekayələrini oxumaq üçün bölməni seçin."
+                    data-en="Select a column to read about our shelter projects, specialist insights, and children's voices.">
+                    Mərkəzimizin layihələri, mütəxəssislərimizin tövsiyələri və uşaqların səmimi hekayələrini oxumaq üçün bölməni seçin.</p>
+                <div class="rubric-grid">
+                    <a href="#media" data-article="ana-sozu"><span class="rubric-icon rose">♧</span><b data-az="Ana sözü"
+                            data-en="A mother's words">Ana sözü</b></a>
+                    <a href="#media" data-article="sosial-isci"><span class="rubric-icon yellow">☼</span><b data-az="Sosial işçi köşəsi"
+                            data-en="Social worker's corner">Sosial işçi köşəsi</b></a>
+                    <a href="#media" data-article="psixoloq"><span class="rubric-icon gold">✿</span><b data-az="Psixoloq köşəsi"
+                            data-en="Psychologist's corner">Psixoloq köşəsi</b></a>
+                    <a href="#media" data-article="pedaqoq"><span class="rubric-icon lilac">▤</span><b data-az="Pedaqoq köşəsi"
+                            data-en="Educator's corner">Pedaqoq köşəsi</b></a>
+                    <a href="#media" data-article="usaqlarin-sesi"><span class="rubric-icon gold">☆</span><b data-az="Uşaqların səsi"
+                            data-en="Children's voices">Uşaqların səsi</b></a>
+                    <a href="#media" data-article="heyat-hekayeleri"><span class="rubric-icon green">♧</span><b data-az="Həyat hekayələri"
+                            data-en="Life stories">Həyat hekayələri</b></a>
+                    <a href="#media" data-article="cemiyyete-aciq-soz"><span class="rubric-icon lilac">♬</span><b data-az="Cəmiyyətə açıq söz"
+                            data-en="A voice to society">Cəmiyyətə açıq söz</b></a>
+                    <a href="#media" data-article="layihelerimiz"><span class="rubric-icon rose">★</span><b data-az="Yeni gələcək layihəsi"
+                            data-en="Brighter future project">Yeni gələcək layihəsi</b></a>
+                </div>
+            </div>
+
+            <div class="journey-block">
+                <div class="section-title">
+                    <h2 data-az="Uşağın inkişaf yolu" data-en="A child's development journey">Uşağın inkişaf yolu</h2>
+                </div>
+                <p data-az="Hər uşağa fərdi yanaşma ilə davamlı sosial və psixoloji dəstək."
+                    data-en="Continuous social and psychological support tailored to every child.">Hər uşağa fərdi yanaşma
+                    ilə davamlı sosial və psixoloji dəstək.</p>
+                <ol class="journey-list">
+                    <li data-az="İlkin qəbul və hüquqi-sosial qiymətləndirmə" data-en="Initial admission and legal-social assessment">İlkin qəbul
+                        və hüquqi-sosial qiymətləndirmə</li>
+                    <li data-az="Təhlükəsiz sığınacaq, isti yemək və qayğı" data-en="Safe shelter, nutrition and daily care">Təhlükəsiz sığınacaq, isti yemək və qayğı</li>
+                    <li data-az="Tibbi müayinə və psixoloji reabilitasiya" data-en="Medical care and psychological rehabilitation">Tibbi müayinə və psixoloji reabilitasiya</li>
+                    <li data-az="Məktəb təhsili, informatika və sənət dərnəkləri" data-en="Schooling, digital skills and craft workshops">Məktəb təhsili, informatika və sənət dərnəkləri</li>
+                    <li data-az="Ailəyə qayıdış və ya cəmiyyətə inteqrasiya" data-en="Family reunification or social integration">Ailəyə qayıdış və ya cəmiyyətə inteqrasiya</li>
+                    <li data-az="Peşə seçimi və müstəqil həyata hazırlıq" data-en="Vocational readiness and independent living">Peşə seçimi və müstəqil həyata hazırlıq</li>
+                </ol>
+                <div class="child-doodle" aria-hidden="true">✧ ↗</div>
+            </div>
+        </section>
+
+        <!-- Son Xəbərlər və Media Bölməsi -->
+        <section class="news-section container" id="media">
+            <div class="section-header-wide">
+                <div>
+                    <span class="eyebrow" data-az="SON XƏBƏRLƏR VƏ MEDİA" data-en="LATEST NEWS & MEDIA">SON XƏBƏRLƏR VƏ MEDİA</span>
+                    <h2 data-az="Son xəbərlər və sığınacaq həyatından yeniliklər"
+                        data-en="Latest news & updates from Ümid Yeri">Son xəbərlər və sığınacaq həyatından yeniliklər</h2>
+                    <p data-az="Binə qəsəbəsindəki sığınacağımızda baş verən mühüm yeniliklər, layihələr və media reportajları ilə tanış olun."
+                        data-en="Read the latest stories, ongoing projects, and media highlights from our shelter in Bina settlement.">
+                        Binə qəsəbəsindəki sığınacağımızda baş verən mühüm yeniliklər, layihələr və media reportajları ilə tanış olun.</p>
+                </div>
+            </div>
+
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-card-media">
+                        <img loading="lazy" src="images/hero-2.jpg" data-fallback-kind="education"
+                            alt="Ümid Yeri sığınacağının tədris və sinif otaqları">
+                    </div>
+                    <div class="news-card-body">
+                        <div class="news-meta-row">
+                            <span class="news-pill" data-az="Son xəbər" data-en="Latest news">Son xəbər</span>
+                            <span class="news-date" data-az="Sığınacaq yeniliyi • 2026" data-en="Shelter update • 2026">Sığınacaq yeniliyi • 2026</span>
+                        </div>
+                        <h3 data-az="53 yerlik müasir sığınacaq binamızda təhsil və yaradıcılıq imkanları genişlənir"
+                            data-en="Expanding education & creative studios in our 53-bed Bina shelter">53 yerlik müasir sığınacaq binamızda təhsil və yaradıcılıq imkanları genişlənir</h3>
+                        <p data-az="2019-cu ildə yenidən qurulan ikimərtəbəli binamızda informatika, rəssamlıq və dərs hazırlığı otaqları daha çox uşağa xidmət edir."
+                            data-en="Rebuilt in 2019, our two-story shelter continues to expand computer, art, and study programs for residents.">
+                            2019-cu ildə yenidən qurulan ikimərtəbəli binamızda informatika, rəssamlıq və dərs hazırlığı otaqları daha çox uşağa xidmət edir.</p>
+                        <button type="button" class="btn primary news-read-btn" data-article="son-xeberler"
+                            data-az="Xəbəri oxu →" data-en="Read news →">Xəbəri oxu →</button>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-card-media">
+                        <img loading="lazy" src="images/hero-3.jpg" data-fallback-kind="painting"
+                            alt="Xalçaçılıq, rəssamlıq və gimnastika layihəsi">
+                    </div>
+                    <div class="news-card-body">
+                        <div class="news-meta-row">
+                            <span class="news-pill" data-az="Layihə" data-en="Project">Layihə</span>
+                            <span class="news-date" data-az="Davamlı proqram" data-en="Ongoing program">Davamlı proqram</span>
+                        </div>
+                        <h3 data-az="“Yeni gələcək üçün”: Xalçaçılıq, rəssamlıq və gimnastika dərnəkləri"
+                            data-en="“For a Brighter Future”: Carpet weaving, painting & gymnastics">“Yeni gələcək üçün”: Xalçaçılıq, rəssamlıq və gimnastika dərnəkləri</h3>
+                        <p data-az="Sığınacağımızda fəaliyyət göstərən sənətkarlıq emalatxanaları və idman bölmələri uşaqların istedadını üzə çıxarır, onları gələcək peşələrə hazırlayır."
+                            data-en="Craft studios and gymnastics training inside our shelter nurture children's talents and prepare teens for future livelihoods.">
+                            Sığınacağımızda fəaliyyət göstərən sənətkarlıq emalatxanaları və idman bölmələri uşaqların istedadını üzə çıxarır, onları gələcək peşələrə hazırlayır.</p>
+                        <button type="button" class="btn primary news-read-btn" data-article="layihelerimiz"
+                            data-az="Xəbəri oxu →" data-en="Read news →">Xəbəri oxu →</button>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-card-media">
+                        <img loading="lazy" src="images/hero-1.jpg" data-fallback-kind="shelter"
+                            alt="Ümid Yeri uşaqlarının media və ictimai tədbirləri">
+                    </div>
+                    <div class="news-card-body">
+                        <div class="news-meta-row">
+                            <span class="news-pill" data-az="Media" data-en="Media">Media</span>
+                            <span class="news-date" data-az="Reportaj və hekayələr" data-en="Stories & press">Reportaj və hekayələr</span>
+                        </div>
+                        <h3 data-az="1997-ci ildən bu yana 3000-dən çox uşağın həyatına toxunan ümid hekayələri"
+                            data-en="Stories of hope touching over 3,000 children's lives since 1997">1997-ci ildən bu yana 3000-dən çox uşağın həyatına toxunan ümid hekayələri</h3>
+                        <p data-az="Sığınacağımızın rəhbəri Nigar Mənsimli və məzunlarımızın televiziya reportajları, sənədli çəkilişlər və cəmiyyətə açıq çağırışları."
+                            data-en="Broadcast features, interviews with founder Nigar Mansimli, and inspiring journeys shared by our shelter alumni.">
+                            Sığınacağımızın rəhbəri Nigar Mənsimli və məzunlarımızın televiziya reportajları, sənədli çəkilişlər və cəmiyyətə açıq çağırışları.</p>
+                        <button type="button" class="btn primary news-read-btn" data-article="media-haqqimizda"
+                            data-az="Xəbəri oxu →" data-en="Read news →">Xəbəri oxu →</button>
+                    </div>
+                </article>
+            </div>
+
+            <aside class="subscribe-banner">
+                <div class="subscribe-copy">
+                    <span class="mail-icon">✉</span>
+                    <div>
+                        <h3 data-az="Sığınacağımızın yeniliklərindən xəbərdar olun" data-en="Stay informed about shelter updates">Sığınacağımızın yeniliklərindən xəbərdar olun</h3>
+                        <p data-az="Xeyriyyə aksiyaları, uşaqların əl işləri sərgiləri və yeni layihələrimiz barədə xəbərləri e-poçtunuza alın."
+                            data-en="Receive updates on charity drives, handmade craft exhibitions, and new shelter initiatives.">
+                            Xeyriyyə aksiyaları, uşaqların əl işləri sərgiləri və yeni layihələrimiz barədə xəbərləri e-poçtunuza alın.</p>
+                    </div>
+                </div>
+                <div class="subscribe-right">
+                    <form id="subscribeForm">
+                        <input type="email" required placeholder="E-poçt ünvanınız"
+                            data-placeholder-az="E-poçt ünvanınız" data-placeholder-en="Your email address">
+                        <button type="submit" class="btn light-btn" data-az="Abunə ol →" data-en="Subscribe →">Abunə ol →</button>
+                    </form>
+                    <div class="socials">
+                        <small data-az="Sosial şəbəkələrdə izləyin:" data-en="Follow us:">Sosial şəbəkələrdə izləyin:</small>
+                        <a href="#elaqe" aria-label="Instagram">◎</a>
+                        <a href="#elaqe" aria-label="Facebook">f</a>
+                        <a href="#elaqe" aria-label="YouTube">▶</a>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <!-- Uşaqların Əl İşləri Mağazası -->
+        <section class="shop-section" id="magaza">
+            <div class="container">
+                <div class="shop-header">
+                    <div>
+                        <span class="eyebrow" data-az="XEYRİYYƏ MAĞAZASI" data-en="CHARITY SHOP">XEYRİYYƏ MAĞAZASI</span>
+                        <h2 data-az="Uşaqların əl işləri və birbaşa dəstək"
+                            data-en="Children's handmade crafts & direct support">Uşaqların əl işləri və birbaşa dəstək</h2>
+                        <p data-az="Hər bir əl işi mərkəzimizdəki uşaqların sevgisi və zəhməti ilə hazırlanıb. Əldə olunan bütün gəlir onların təhsilinə və yaradıcılıq dərnəklərinə yönəlir."
+                            data-en="Every handmade piece is crafted with love and care by children at our center. All proceeds directly fund their education and creative workshops.">
+                            Hər bir əl işi mərkəzimizdəki uşaqların sevgisi və zəhməti ilə hazırlanıb. Əldə olunan bütün gəlir onların təhsilinə və yaradıcılıq dərnəklərinə yönəlir.</p>
+                    </div>
+                    <button type="button" class="btn light-btn cart-trigger" id="openCartBtn">
+                        <span>🛍</span>
+                        <span data-az="Səbət" data-en="Cart">Səbət</span>
+                        <span class="cart-badge" id="cartBadge">0</span>
+                    </button>
+                </div>
+
+                <div class="shop-toolbar">
+                    <div class="category-filters" role="group" aria-label="Məhsul kateqoriyaları">
+                        <button type="button" class="filter-btn active" data-filter="all" data-az="Hamısı" data-en="All">Hamısı</button>
+                        <button type="button" class="filter-btn" data-filter="paintings" data-az="Rəsmlər" data-en="Paintings">Rəsmlər</button>
+                        <button type="button" class="filter-btn" data-filter="crafts" data-az="Əl işləri" data-en="Handcrafts">Əl işləri</button>
+                        <button type="button" class="filter-btn" data-filter="souvenirs" data-az="Suvenirlər" data-en="Souvenirs">Suvenirlər</button>
+                    </div>
+                </div>
+
+                <div class="product-grid" id="productGrid">
+                    <article class="product-card" data-id="painting-spring" data-category="paintings" data-price="45">
+                        <div class="product-media">
+                            <img loading="lazy"
+                                src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80"
+                                data-fallback-kind="painting"
+                                alt="Uşağın çəkdiyi Bahar ümidi kətan rəsm əsəri">
+                            <span class="product-tag" data-az="Rəsm əsəri" data-en="Painting">Rəsm əsəri</span>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-author" data-az="Müəllif: Aylin (10 yaş)" data-en="Artist: Aylin (age 10)">Müəllif: Aylin (10 yaş)</span>
+                            <h3 class="product-title" data-az="“Bahar ümidi” — kətan rəsm əsəri" data-en="“Spring Hope” — Canvas Painting">“Bahar ümidi” — kətan rəsm əsəri</h3>
+                            <p class="product-desc" data-az="10 yaşlı Aylinin akril boyalarla çəkdiyi rəngarəng bahar mənzərəsi (30×40 sm)."
+                                data-en="Colorful spring landscape painted in acrylic by 10-year-old Aylin (30×40 cm).">10 yaşlı Aylinin akril boyalarla çəkdiyi rəngarəng bahar mənzərəsi (30×40 sm).</p>
+                            <div class="product-price-row">
+                                <strong class="product-price">45 AZN</strong>
+                                <span class="product-badge" data-az="1 ədəd unikaldır" data-en="Unique 1 of 1">1 ədəd unikaldır</span>
+                            </div>
+                            <div class="product-actions">
+                                <button type="button" class="btn primary btn-add-cart" data-product-id="painting-spring" data-az="Səbətə at" data-en="Add to cart">Səbətə at</button>
+                                <button type="button" class="btn soft-btn btn-direct-child" data-product-id="painting-spring" data-az="Bu uşağa birbaşa dəstək ol" data-en="Support this child directly">Bu uşağa birbaşa dəstək ol</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-id="craft-teddy" data-category="crafts" data-price="28">
+                        <div class="product-media">
+                            <img loading="lazy"
+                                src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=800&q=80"
+                                data-fallback-kind="teddy"
+                                alt="Əl işi toxunma ayı oyuncağı">
+                            <span class="product-tag" data-az="Əl işi" data-en="Handcraft">Əl işi</span>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-author" data-az="Müəllif: Nərgiz (12 yaş)" data-en="Maker: Nargiz (age 12)">Müəllif: Nərgiz (12 yaş)</span>
+                            <h3 class="product-title" data-az="Əl işi toxunma ayı oyuncağı" data-en="Handmade Knitted Teddy Bear">Əl işi toxunma ayı oyuncağı</h3>
+                            <p class="product-desc" data-az="12 yaşlı Nərgizin təbii pambıq iplikdən toxuduğu yumşaq xeyriyyə oyuncağı."
+                                data-en="Soft charity plush bear knitted from natural cotton yarn by 12-year-old Nargiz.">12 yaşlı Nərgizin təbii pambıq iplikdən toxuduğu yumşaq xeyriyyə oyuncağı.</p>
+                            <div class="product-price-row">
+                                <strong class="product-price">28 AZN</strong>
+                                <span class="product-badge" data-az="Təbii pambıq" data-en="Natural cotton">Təbii pambıq</span>
+                            </div>
+                            <div class="product-actions">
+                                <button type="button" class="btn primary btn-add-cart" data-product-id="craft-teddy" data-az="Səbətə at" data-en="Add to cart">Səbətə at</button>
+                                <button type="button" class="btn soft-btn btn-direct-child" data-product-id="craft-teddy" data-az="Bu uşağa birbaşa dəstək ol" data-en="Support this child directly">Bu uşağa birbaşa dəstək ol</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-id="craft-mug" data-category="crafts" data-price="24">
+                        <div class="product-media">
+                            <img loading="lazy"
+                                src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80"
+                                data-fallback-kind="mug"
+                                alt="Əl işi keramika fincan">
+                            <span class="product-tag" data-az="Əl işi" data-en="Handcraft">Əl işi</span>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-author" data-az="Müəllif: Murad (13 yaş)" data-en="Maker: Murad (age 13)">Müəllif: Murad (13 yaş)</span>
+                            <h3 class="product-title" data-az="Əl işi keramika fincan" data-en="Handmade Ceramic Mug">Əl işi keramika fincan</h3>
+                            <p class="product-desc" data-az="13 yaşlı Muradın dulusçuluq dərnəyində hazırladığı naxışlı keramika fincan."
+                                data-en="Hand-glazed patterned ceramic mug crafted by 13-year-old Murad in pottery studio.">13 yaşlı Muradın dulusçuluq dərnəyində hazırladığı naxışlı keramika fincan.</p>
+                            <div class="product-price-row">
+                                <strong class="product-price">24 AZN</strong>
+                                <span class="product-badge" data-az="Dulusçuluq" data-en="Pottery studio">Dulusçuluq</span>
+                            </div>
+                            <div class="product-actions">
+                                <button type="button" class="btn primary btn-add-cart" data-product-id="craft-mug" data-az="Səbətə at" data-en="Add to cart">Səbətə at</button>
+                                <button type="button" class="btn soft-btn btn-direct-child" data-product-id="craft-mug" data-az="Bu uşağa birbaşa dəstək ol" data-en="Support this child directly">Bu uşağa birbaşa dəstək ol</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-id="souvenir-cards" data-category="souvenirs" data-price="15">
+                        <div class="product-media">
+                            <img loading="lazy"
+                                src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 240'><rect width='360' height='240' fill='%23fbf4f1'/><g transform='rotate(-8 150 125)'><rect x='95' y='52' width='125' height='150' rx='10' fill='%23fff' stroke='%23e4c4c1' stroke-width='3'/></g><g transform='rotate(6 205 125)'><rect x='135' y='48' width='125' height='150' rx='10' fill='%23fffaf6' stroke='%23d89aa2' stroke-width='3'/><circle cx='197' cy='105' r='16' fill='%23e5b65d' opacity='0.85'/><circle cx='178' cy='95' r='10' fill='%23ce7d89'/><circle cx='216' cy='95' r='10' fill='%23ce7d89'/><line x1='197' y1='121' x2='197' y2='168' stroke='%23849e70' stroke-width='4' stroke-linecap='round'/></g></svg>"
+                                data-fallback-kind="cards"
+                                alt="Əl işi açıqca dəsti">
+                            <span class="product-tag" data-az="Suvenir" data-en="Souvenir">Suvenir</span>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-author" data-az="Müəllif: Leyla və qrupu (9 yaş)" data-en="Makers: Leyla & group (age 9)">Müəllif: Leyla və qrupu (9 yaş)</span>
+                            <h3 class="product-title" data-az="Əl işi açıqca dəsti (5 ədəd)" data-en="Handmade Greeting Card Set (5 pcs)">Əl işi açıqca dəsti (5 ədəd)</h3>
+                            <p class="product-desc" data-az="9 yaşlı Leyla və dostlarının qurudulmuş çiçəklərlə bəzədiyi təbrik açıqcaları."
+                                data-en="Greeting cards decorated with pressed flowers by 9-year-old Leyla and friends.">9 yaşlı Leyla və dostlarının qurudulmuş çiçəklərlə bəzədiyi təbrik açıqcaları.</p>
+                            <div class="product-price-row">
+                                <strong class="product-price">15 AZN</strong>
+                                <span class="product-badge" data-az="5 ədəd dəst" data-en="Set of 5">5 ədəd dəst</span>
+                            </div>
+                            <div class="product-actions">
+                                <button type="button" class="btn primary btn-add-cart" data-product-id="souvenir-cards" data-az="Səbətə at" data-en="Add to cart">Səbətə at</button>
+                                <button type="button" class="btn soft-btn btn-direct-child" data-product-id="souvenir-cards" data-az="Bu uşağa birbaşa dəstək ol" data-en="Support this child directly">Bu uşağa birbaşa dəstək ol</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-id="souvenir-house" data-category="souvenirs" data-price="32">
+                        <div class="product-media">
+                            <img loading="lazy"
+                                src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 240'><rect width='360' height='240' fill='%23fff8f4'/><polygon points='180,48 95,112 265,112' fill='%23b95f70'/><rect x='112' y='112' width='136' height='92' rx='6' fill='%23f3dfd5' stroke='%23d8b4a8' stroke-width='3'/><rect x='162' y='148' width='36' height='56' rx='18' fill='%23b95f70'/><circle cx='180' cy='88' r='11' fill='%23fffaf6'/><circle cx='70' cy='165' r='22' fill='%23849e70' opacity='0.8'/><rect x='67' y='182' width='6' height='22' fill='%238c6d62'/></svg>"
+                                data-fallback-kind="house"
+                                alt="Rənglənmiş taxta ev suveniri">
+                            <span class="product-tag" data-az="Suvenir" data-en="Souvenir">Suvenir</span>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-author" data-az="Müəllif: Emil (14 yaş)" data-en="Maker: Emil (age 14)">Müəllif: Emil (14 yaş)</span>
+                            <h3 class="product-title" data-az="Rənglənmiş taxta ev suveniri" data-en="Painted Wooden House Souvenir">Rənglənmiş taxta ev suveniri</h3>
+                            <p class="product-desc" data-az="14 yaşlı Emilin əl ilə yonub bəzədiyi “Ümid Evi” dekorativ taxta suveniri."
+                                data-en="Hand-carved and painted “House of Hope” wooden decor made by 14-year-old Emil.">14 yaşlı Emilin əl ilə yonub bəzədiyi “Ümid Evi” dekorativ taxta suveniri.</p>
+                            <div class="product-price-row">
+                                <strong class="product-price">32 AZN</strong>
+                                <span class="product-badge" data-az="Təbii taxta" data-en="Natural wood">Təbii taxta</span>
+                            </div>
+                            <div class="product-actions">
+                                <button type="button" class="btn primary btn-add-cart" data-product-id="souvenir-house" data-az="Səbətə at" data-en="Add to cart">Səbətə at</button>
+                                <button type="button" class="btn soft-btn btn-direct-child" data-product-id="souvenir-house" data-az="Bu uşağa birbaşa dəstək ol" data-en="Support this child directly">Bu uşağa birbaşa dəstək ol</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-id="craft-bracelet" data-category="crafts" data-price="18">
+                        <div class="product-media">
+                            <img loading="lazy"
+                                src="https://images.unsplash.com/photo-1648395862836-03514a44400e?auto=format&fit=crop&w=800&q=80"
+                                data-fallback-kind="bracelet"
+                                alt="Əl işi muncuq qolbaq">
+                            <span class="product-tag" data-az="Əl işi" data-en="Handcraft">Əl işi</span>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-author" data-az="Müəllif: Fidan (11 yaş)" data-en="Maker: Fidan (age 11)">Müəllif: Fidan (11 yaş)</span>
+                            <h3 class="product-title" data-az="Əl işi muncuq qolbaq" data-en="Handmade Beaded Bracelet">Əl işi muncuq qolbaq</h3>
+                            <p class="product-desc" data-az="11 yaşlı Fidanın pastel rəngli muncuqlar və ürək detalı ilə hazırladığı qolbaq."
+                                data-en="Handcrafted bracelet made with pastel beads and a tiny heart charm by 11-year-old Fidan.">11 yaşlı Fidanın pastel rəngli muncuqlar və ürək detalı ilə hazırladığı qolbaq.</p>
+                            <div class="product-price-row">
+                                <strong class="product-price">18 AZN</strong>
+                                <span class="product-badge" data-az="Əl toxuması" data-en="Handwoven">Əl toxuması</span>
+                            </div>
+                            <div class="product-actions">
+                                <button type="button" class="btn primary btn-add-cart" data-product-id="craft-bracelet" data-az="Səbətə at" data-en="Add to cart">Səbətə at</button>
+                                <button type="button" class="btn soft-btn btn-direct-child" data-product-id="craft-bracelet" data-az="Bu uşağa birbaşa dəstək ol" data-en="Support this child directly">Bu uşağa birbaşa dəstək ol</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="cart-summary-card" id="cartSummary">
+                    <div class="cart-summary-top">
+                        <div>
+                            <span class="eyebrow" data-az="SƏBƏT XÜLASƏSİ" data-en="CART SUMMARY">SƏBƏT XÜLASƏSİ</span>
+                            <h3 id="cartSummaryTitle" data-az="Seçilmiş əl işləri" data-en="Selected handmade items">Seçilmiş əl işləri</h3>
+                        </div>
+                        <div class="cart-summary-metrics">
+                            <span id="cartCountLabel">0 məhsul</span>
+                            <strong id="cartTotalLabel">0 AZN</strong>
+                        </div>
+                    </div>
+
+                    <div class="cart-inline-list" id="cartInlineList"></div>
+
+                    <div class="cart-summary-actions">
+                        <button type="button" class="btn primary" id="openOrderModalBtn" data-az="Sifarişi tamamla →" data-en="Complete order →">Sifarişi tamamla →</button>
+                        <button type="button" class="btn light-btn" id="clearCartBtn" data-az="Səbəti təmizlə" data-en="Clear cart">Səbəti təmizlə</button>
+                    </div>
+                </div>
+
+                <div class="direct-aid-banner">
+                    <div>
+                        <span class="eyebrow" data-az="BİRBAŞA DƏSTƏK" data-en="DIRECT AID">BİRBAŞA DƏSTƏK</span>
+                        <h3 data-az="Əl işi seçmədən də uşaqlara birbaşa yardım edə bilərsiniz."
+                            data-en="You can also send direct support without purchasing an item.">Əl işi seçmədən də uşaqlara birbaşa yardım edə bilərsiniz.</h3>
+                    </div>
+                    <button type="button" class="btn primary wide-cta" data-open-donate
+                        data-az="Əl işi almadan birbaşa yardım göndər ♡"
+                        data-en="Send direct aid without buying a craft ♡">Əl işi almadan birbaşa yardım göndər ♡</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact container" id="elaqe">
+            <div class="contact-details">
+                <span class="eyebrow" data-az="BİZİMLƏ ƏLAQƏ" data-en="CONTACT US">BİZİMLƏ ƏLAQƏ</span>
+                <h2 data-az="Sizin dəstəyiniz uşaqların gələcəyini dəyişir." data-en="Your support changes children's lives.">Sizin dəstəyiniz uşaqların gələcəyini dəyişir.</h2>
+                <p data-az="İanə, könüllülük, əl işi sərgiləri və tərəfdaşlıq müraciətləri üçün sığınacağımızla birbaşa əlaqə saxlaya bilərsiniz."
+                    data-en="Reach out directly to our shelter for donations, volunteering, craft exhibitions, or partnerships.">
+                    İanə, könüllülük, əl işi sərgiləri və tərəfdaşlıq müraciətləri üçün sığınacağımızla birbaşa əlaqə saxlaya bilərsiniz.</p>
+                <div class="contact-list">
+                    <p><strong>✉</strong> contact@umidyeri.org</p>
+                    <p><strong>☎</strong> (+994 12) 556-19-16 &nbsp;|&nbsp; (+994 55) 222-02-12 &nbsp;|&nbsp; (+994 55) 222-02-03</p>
+                    <p><strong>⌖</strong> <span data-az="Bakı şəhəri, Xəzər rayonu, Binə qəsəbəsi, İmadəddin Nəsimi küçəsi 130"
+                        data-en="130 Imadaddin Nasimi St., Bina settlement, Khazar district, Baku, Azerbaijan">Bakı şəhəri, Xəzər rayonu, Binə qəsəbəsi, İmadəddin Nəsimi küçəsi 130</span></p>
+                </div>
+            </div>
+            <form id="contactForm">
+                <label>
+                    <span data-az="Adınız" data-en="Your name">Adınız</span>
+                    <input required name="name" placeholder="Ad və soyad"
+                        data-placeholder-az="Ad və soyad" data-placeholder-en="Full name">
+                </label>
+                <label>
+                    <span data-az="E-poçt" data-en="Email">E-poçt</span>
+                    <input required type="email" name="email" placeholder="email@example.com"
+                        data-placeholder-az="email@example.com" data-placeholder-en="email@example.com">
+                </label>
+                <label>
+                    <span data-az="Mesajınız" data-en="Your message">Mesajınız</span>
+                    <textarea required rows="4" name="message" placeholder="Mesajınızı yazın..."
+                        data-placeholder-az="Mesajınızı yazın..." data-placeholder-en="Write your message..."></textarea>
+                </label>
+                <button type="submit" class="btn primary" data-az="Müraciəti göndər →" data-en="Send message →">Müraciəti göndər →</button>
+                <p id="formStatus" class="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <a class="logo footer-logo" href="#ana-sehife">
+                <span class="logo-mark" aria-hidden="true">
+                    <svg class="logo-svg" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="56" height="56" rx="15" fill="#59464c" />
+                        <path d="M9 26.5L28 11L47 26.5" stroke="#f0b6bc" stroke-width="4" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M15 24V43C15 44.6569 16.3431 46 18 46H38C39.6569 46 41 44.6569 41 43V24"
+                            stroke="#f0b6bc" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path
+                            d="M28 40C28 40 20 34.4 20 28.6C20 25.8 22.1 23.8 24.7 23.8C26.3 23.8 27.5 24.7 28 25.8C28.5 24.7 29.7 23.8 31.3 23.8C33.9 23.8 36 25.8 36 28.6C36 34.4 28 40 28 40Z"
+                            fill="#f0b6bc" />
+                        <circle cx="28" cy="19.5" r="2.6" fill="#e5b65d" />
+                    </svg>
+                </span>
+                <span class="logo-copy">
+                    <strong>Ümid Yeri</strong>
+                    <small data-az="Uşaq Sığınacağı və Reabilitasiya Mərkəzi"
+                        data-en="Children's Shelter & Rehabilitation Center">Uşaq Sığınacağı və Reabilitasiya Mərkəzi</small>
+                </span>
+            </a>
+            <p data-az="Bakı, Binə qəsəbəsi • 1997-ci ildən uşaqların gələcəyinə açılan qapı."
+                data-en="Bina, Baku • Opening doors to a brighter future for children since 1997.">Bakı, Binə qəsəbəsi • 1997-ci ildən uşaqların gələcəyinə açılan qapı.</p>
+            <span>© 2026 Ümid Yeri</span>
+        </div>
+    </footer>
+
+    <!-- İanə / Ümid Yeri Dostu / Birbaşa Uşaq Dəstəyi Modalı -->
+    <div class="modal" id="donateModal" role="dialog" aria-modal="true" aria-labelledby="donateModalTitle">
+        <div class="modal-bg" data-close></div>
+        <div class="modal-card">
+            <button type="button" class="close" data-close aria-label="Bağla">×</button>
+            <span class="eyebrow" id="donateModalEyebrow">DƏSTƏYİNİZ DƏYƏRLİDİR</span>
+            <h2 id="donateModalTitle">Ümid Yerinə dəstək olun</h2>
+            <p id="donateModalDesc">İanə məbləğini seçin.</p>
+
+            <div id="friendOptionsWrap" class="friend-options" hidden>
+                <p class="field-label" id="friendRoleLabel">Dostluq və könüllü dəstək istiqaməti</p>
+                <div class="friend-roles" id="friendRoles">
+                    <button type="button" class="friend-role-btn chosen" data-role="mentor">Könüllü mentorluq</button>
+                    <button type="button" class="friend-role-btn" data-role="workshop">Yaradıcılıq və tədbir dəstəyi</button>
+                    <button type="button" class="friend-role-btn" data-role="monthly">Aylıq dostluq töhfəsi</button>
+                    <button type="button" class="friend-role-btn" data-role="partner">İcma və tərəfdaşlıq</button>
+                </div>
+                <div class="friend-fields">
+                    <label>
+                        <span id="friendNameLabel">Ad və soyad</span>
+                        <input id="friendNameInput" type="text" placeholder="Adınız və soyadınız"
+                            data-placeholder-az="Adınız və soyadınız" data-placeholder-en="Your full name">
+                    </label>
+                    <label>
+                        <span id="friendContactLabel">Telefon və ya e-poçt</span>
+                        <input id="friendContactInput" type="text" placeholder="+994 ... və ya email"
+                            data-placeholder-az="+994 ... və ya email" data-placeholder-en="+994 ... or email">
+                    </label>
+                </div>
+            </div>
+
+            <div id="donateAmountsWrap">
+                <div class="amounts">
+                    <button type="button" data-value="10">10 ₼</button>
+                    <button type="button" class="chosen" data-value="25">25 ₼</button>
+                    <button type="button" data-value="50">50 ₼</button>
+                    <button type="button" data-value="100">100 ₼</button>
+                </div>
+                <label>
+                    <span data-az="Başqa məbləğ" data-en="Other amount">Başqa məbləğ</span>
+                    <input id="otherAmount" type="number" min="1" placeholder="AZN"
+                        data-placeholder-az="AZN" data-placeholder-en="AZN">
+                </label>
+                <div class="pay-kind">
+                    <label><input type="radio" name="kind" value="once" checked> <span data-az="Birdəfəlik" data-en="One-time">Birdəfəlik</span></label>
+                    <label><input type="radio" name="kind" value="monthly"> <span data-az="Aylıq" data-en="Monthly">Aylıq</span></label>
+                </div>
+            </div>
+
+            <button type="button" class="btn primary full" id="donateNext">Davam et →</button>
+            <p class="status" id="donateStatus" aria-live="polite"></p>
+        </div>
+    </div>
+
+    <!-- Oxu / Detal Modalı -->
+    <div class="modal" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="articleModalTitle">
+        <div class="modal-bg" data-close></div>
+        <div class="modal-card modal-card-wide">
+            <button type="button" class="close" data-close aria-label="Bağla">×</button>
+            <span class="eyebrow" id="articleModalEyebrow">RUBRİKA</span>
+            <h2 id="articleModalTitle">Başlıq</h2>
+            <p class="article-meta" id="articleModalMeta"></p>
+            <div class="article-body" id="articleModalBody"></div>
+            <blockquote class="article-quote" id="articleModalQuote"></blockquote>
+            <div class="modal-actions-row">
+                <button type="button" class="btn primary" id="articleSupportBtn" data-az="Bu sahəyə dəstək ol ♡" data-en="Support this cause ♡">Bu sahəyə dəstək ol ♡</button>
+                <button type="button" class="btn light-btn" data-close data-az="Bağla" data-en="Close">Bağla</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Səbət və Sifariş Modalı -->
+    <div class="modal" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle">
+        <div class="modal-bg" data-close></div>
+        <div class="modal-card modal-card-wide">
+            <button type="button" class="close" data-close aria-label="Bağla">×</button>
+            <span class="eyebrow" data-az="XEYRİYYƏ SİFARİŞİ" data-en="CHARITY ORDER">XEYRİYYƏ SİFARİŞİ</span>
+            <h2 id="cartModalTitle" data-az="Səbət və sifariş" data-en="Cart & checkout">Səbət və sifariş</h2>
+            <p id="cartModalSubtitle" data-az="Seçdiyiniz əl işlərini yoxlayın və sifariş sorğusunu tamamlayın."
+                data-en="Review your selected crafts and complete your order request.">Seçdiyiniz əl işlərini yoxlayın və sifariş sorğusunu tamamlayın.</p>
+
+            <div class="cart-modal-items" id="cartModalItems"></div>
+
+            <div class="cart-modal-total-bar">
+                <span data-az="Ümumi məbləğ" data-en="Total amount">Ümumi məbləğ</span>
+                <strong id="cartModalTotal">0 AZN</strong>
+            </div>
+
+            <form id="orderForm" class="order-form">
+                <div class="order-form-grid">
+                    <label>
+                        <span data-az="Ad və soyad" data-en="Full name">Ad və soyad</span>
+                        <input required name="customerName" placeholder="Ad və soyad"
+                            data-placeholder-az="Ad və soyad" data-placeholder-en="Full name">
+                    </label>
+                    <label>
+                        <span data-az="Əlaqə nömrəsi" data-en="Phone number">Əlaqə nömrəsi</span>
+                        <input required name="customerPhone" type="tel" placeholder="+994 50 000 00 00"
+                            data-placeholder-az="+994 50 000 00 00" data-placeholder-en="+994 50 000 00 00">
+                    </label>
+                </div>
+                <label>
+                    <span data-az="Çatdırılma ünvanı və ya qeyd" data-en="Delivery address or note">Çatdırılma ünvanı və ya qeyd</span>
+                    <input required name="customerAddress" placeholder="Şəhər, küçə, qeyd..."
+                        data-placeholder-az="Şəhər, küçə, qeyd..." data-placeholder-en="City, street, note...">
+                </label>
+                <div class="pay-kind">
+                    <label><input type="radio" name="orderPayment" value="card" checked> <span data-az="Onlayn kart sorğusu" data-en="Online card request">Onlayn kart sorğusu</span></label>
+                    <label><input type="radio" name="orderPayment" value="cash"> <span data-az="Təhvil zamanı ödəniş" data-en="Pay on delivery">Təhvil zamanı ödəniş</span></label>
+                </div>
+                <button type="submit" class="btn primary full" id="orderSubmitBtn" data-az="Sifarişi təsdiqlə →" data-en="Confirm order →">Sifarişi təsdiqlə →</button>
+                <p class="status" id="orderStatus" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
