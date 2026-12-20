@@ -1,5 +1,6 @@
 * {
     box-sizing: border-box;
+    
 }
 
 /* Ağ rejim (standart işıqlı mövzu) */
@@ -256,6 +257,31 @@ textarea:focus-visible {
 .theme-icon {
     font-size: 15px;
     line-height: 1;
+}
+
+.header-socials {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.social-mini {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--surface-pill);
+    color: var(--rose);
+    display: grid;
+    place-items: center;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.social-mini:hover {
+    background: var(--rose);
+    border-color: var(--rose);
+    color: #fff;
+    transform: translateY(-1px);
 }
 
 .search-btn {
@@ -829,6 +855,46 @@ textarea:focus-visible {
     font-size: 13.5px;
     color: var(--rose);
     font-weight: 700;
+}
+
+.about-pillars {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.about-pillar-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 22px;
+    box-shadow: var(--shadow-soft);
+}
+
+.about-pillar-tag {
+    display: inline-block;
+    padding: 4px 11px;
+    border-radius: 999px;
+    background: var(--surface-pill);
+    color: var(--rose);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.about-pillar-card h3 {
+    margin: 0 0 8px;
+    font-size: 17.5px;
+    line-height: 1.3;
+    color: var(--ink-strong);
+}
+
+.about-pillar-card p {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.6;
 }
 
 /* Statistikalar */
@@ -1456,6 +1522,7 @@ textarea:focus-visible {
 
 .socials {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 10px;
     margin-top: 12px;
@@ -1468,12 +1535,14 @@ textarea:focus-visible {
 
 .socials a {
     background: rgba(255, 255, 255, 0.2);
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
     transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
@@ -1884,6 +1953,201 @@ textarea:focus-visible {
     margin-right: 8px;
 }
 
+.map-card {
+    margin-top: 20px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-pale);
+    box-shadow: var(--shadow-soft);
+    height: 220px;
+}
+
+.map-card iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.map-actions {
+    margin-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.map-actions .btn {
+    min-height: 44px;
+    padding: 10px 18px;
+    font-size: 13.5px;
+}
+
+.social-links-row {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.social-pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-pale);
+    color: var(--ink);
+    font-size: 13.5px;
+    font-weight: 700;
+    transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.social-pill-btn:hover {
+    border-color: var(--rose2);
+    background: var(--surface-tint);
+    color: var(--rose);
+    transform: translateY(-1px);
+}
+
+/* Şikayət qutusu */
+.complaint-section {
+    padding-bottom: 72px;
+}
+
+.complaint-card {
+    background: linear-gradient(135deg, var(--surface-soft) 0%, var(--surface-pale) 100%);
+    border: 1px solid var(--line-strong);
+    border-radius: 20px;
+    padding: 38px 40px;
+    box-shadow: var(--shadow-soft);
+    display: grid;
+    grid-template-columns: 0.95fr 1.15fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.complaint-info h2 {
+    margin: 10px 0 14px;
+    font-size: clamp(1.65rem, 2.4vw, 2.15rem);
+    line-height: 1.2;
+    color: var(--ink-strong);
+}
+
+.complaint-info p {
+    margin: 0 0 18px;
+    font-size: 15.5px;
+    color: var(--muted);
+}
+
+.complaint-notes {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.complaint-count-badge {
+    display: inline-block;
+    margin: 4px 0 0;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    color: var(--rose);
+    font-size: 13.5px;
+    font-weight: 700;
+}
+
+.complaint-form {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 26px 28px;
+    display: grid;
+    gap: 15px;
+}
+
+.complaint-form label {
+    display: block;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.complaint-check {
+    display: flex !important;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: var(--surface-pale);
+    border: 1px solid var(--line);
+    color: var(--ink) !important;
+    cursor: pointer;
+}
+
+.complaint-check input {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: var(--rose);
+}
+
+.complaint-row-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.complaint-form input[type="text"],
+.complaint-form textarea,
+.complaint-select {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+    margin-top: 7px;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    font: 15px "DM Sans", sans-serif;
+    color: var(--ink);
+    background: var(--surface-input);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.complaint-form input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.complaint-form input:focus,
+.complaint-form textarea:focus,
+.complaint-select:focus {
+    border-color: var(--rose);
+    box-shadow: 0 0 0 3px rgba(207, 111, 129, 0.18);
+}
+
+.footer-socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.footer-socials a {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--footer-ink);
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+    transition: background-color 0.2s ease;
+}
+
+.footer-socials a:hover {
+    background: var(--rose);
+}
+
 .contact form {
     display: grid;
     gap: 16px;
@@ -2220,7 +2484,11 @@ footer {
 }
 
 /* Responsiv düzülüşlər */
-@media (max-width: 1280px) {
+@media (max-width: 1320px) {
+    .header-socials {
+        display: none;
+    }
+
     .header nav a {
         font-size: 12.5px;
         padding: 8px 8px;
@@ -2272,9 +2540,14 @@ footer {
 
     .about-grid,
     .direct-transfer-card,
+    .complaint-card,
     .editorial-split,
     .subscribe-banner {
         grid-template-columns: 1fr;
+    }
+
+    .about-pillars {
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .news-grid,
@@ -2483,8 +2756,19 @@ footer {
     }
 
     .order-form-grid,
-    .friend-roles {
+    .friend-roles,
+    .about-pillars,
+    .complaint-row-grid {
         grid-template-columns: 1fr;
+    }
+
+    .complaint-card {
+        padding: 24px 18px;
+        gap: 22px;
+    }
+
+    .complaint-form {
+        padding: 20px 16px;
     }
 
     .contact {
